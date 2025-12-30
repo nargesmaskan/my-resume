@@ -1,0 +1,125 @@
+.Homepage-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../IMAGE/4k-laptop-on-gloomy-desk-f7k0g3xufpxxwjk9.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    z-index: -3;
+}
+
+/* لایه ستاره‌ها */
+.Stars-layer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('../IMAGE/stars.gif');
+    background-repeat: repeat;
+    background-size: cover;
+    opacity: 0.25;
+    z-index: -2;
+    pointer-events: none;
+    animation: starsMove 60s linear infinite;
+}
+
+@keyframes starsMove {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 1000px 1000px;
+    }
+}
+
+/* مرکز محتوای صفحه */
+.homepage-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+/* استایل متن و دکمه */
+.Homepage-title {
+    animation: fadeIn 1.5s ease-in;
+}
+.title {
+    font-size: 48px;
+    color: #5c045c;
+    font-family: "Oswald", sans-serif;
+    margin-bottom: 10px;
+}
+.typing {
+  width: 0;
+  color:  #c50cc5;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid #5c045c;
+  animation: typing 3s steps(20, end) forwards, blink 0.7s step-end infinite;
+}
+@keyframes typing {
+  from { width: 0; }
+  to { width: 17ch; }
+}
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+/* .job {
+    font-size: 24px;
+    color: #a81aa8;
+    margin-bottom: 30px;
+    font-family: "Oswald", sans-serif;
+} */
+.home-button {
+    margin: 10px;
+    padding: 12px 24px;
+    border-radius: 30px;
+    border: 2px solid #a81aa8;
+    background-color: transparent;
+    color: #a81aa8;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.home-button:hover {
+    background-color: #a81aa8;
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(168, 26, 168, 0.4);
+}
+
+/* fadeIn animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* واکنش‌گرا */
+@media (max-width: 768px) {
+    .title {
+        font-size: 28px;
+    }
+    .job {
+        font-size: 18px;
+    }
+    .home-button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }}

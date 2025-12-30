@@ -1,0 +1,47 @@
+.About-container{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(135deg, #0a0a23,#6e1b83);
+    color: aliceblue;
+    background-size: cover;
+    height: 100%;
+}
+.about-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12;
+
+}
+.About-p{
+    width: 50%;
+    position: relative;
+    left: 70px;
+    top: 70px;
+}
+.about-header{
+    position: relative;
+    top: 80px;
+    
+}
+.about-header h1{
+font-size: 3rem;
+background: linear-gradient(to right,#461970,#7c0340,#ef4444);
+background-clip: text;
+-webkit-text-fill-color: transparent;
+text-transform: uppercase;
+text-align: center;
+}
+.about-img{
+    height: 400px;
+    width: 500px;
+    transition: transform 0.4s ease;
+  position: absolute;
+  left: 400px;
+  top: 90px;
+  border-radius: 50%;
+  
+}
+.about-img:hover{
+    transform: scale(1.05);
+}

@@ -1,0 +1,130 @@
+.projects-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(255, 192, 203, 0.3);
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* body{
+    overflow-x:hidden ;
+    overflow-y: scroll;
+     z-index: -2;
+} */
+.projects-wrapper{
+  font-family: "Oswald", sans-serif;
+  font-weight: 400; 
+  min-height: 100vh;
+  padding-top: 20px;
+  width: 100vw;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  left: 0;
+  top:0px;
+}
+.projects-bg{
+    background: #0e001f;
+    background-size: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 160vh;
+}
+.projects-cards{
+    margin: 50px 20px;
+     display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  position: relative;
+}
+.projects-card{
+     background:linear-gradient(145deg,#24002e,#3a0050) ;
+     border: 1px solid #5c0c65;
+     backdrop-filter: blur(8px);
+     animation: fadeInUp 0.8s ease forwards;
+     animation-delay: calc(0.1s * var(--i)); 
+     opacity: 0; /* شروع مخفی */
+     color: #fff0f5;
+     /* width: 250px; */
+     height: 400px;
+     border-radius: 30px;
+     box-shadow: 0 4px 10px #a0a2b9;
+     padding:8px 30px;
+     margin-top: 15px;
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: space-between;
+}
+.projects-card:hover{
+    transform: translateY(-8px) scale(1.02);
+}
+.projects-card p{
+    margin-top: 0;
+    font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.projects-card h2{
+    margin-top: 0;
+font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.project-h1{
+
+position: relative;
+top: 50px;
+}
+.project-h1 h1{
+    font-size: 3rem;
+background: linear-gradient(to right,#461970,#7c0340,#ef4444);
+background-clip: text;
+-webkit-text-fill-color: transparent;
+text-transform: uppercase;
+text-align: center;
+
+}
+.button-container {
+    display: flex;
+     font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight:400;
+    gap: 10px;
+    align-items: center;
+    
+}
+.button-container button{
+    align-items: center;
+  margin-bottom: 18px; 
+  font-style: normal;
+  cursor: pointer;
+  animation: pulse 2s infinite;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #410449;
+    color: white;
+}
+.codeview{
+    cursor: pointer;
+    transition: opacity 10s ease; 
+    opacity: 0;
+}
+.projects-card:hover .codeview{
+    opacity: 1;
+}
+.button-container button:hover {
+    transform: scale(1.05); 
+}

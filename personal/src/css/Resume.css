@@ -1,0 +1,161 @@
+.resume-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(255, 192, 203, 0.3);
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+body{
+    overflow-x:hidden ;
+    overflow-y: scroll;
+     z-index: -2;
+}
+.Resume-wrapper{
+  font-family: "Oswald", sans-serif;
+  font-weight: 400; /* Adjust as necessary */
+  font-style: normal;    
+ 
+  min-height: 100vh;
+  padding-top: 20px;
+  width: 100vw;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  left: 0;
+  top:0px;
+}
+.Resume-bg{
+    background: #0e001f;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 160vh;
+}
+.Resume-bg.light{
+    background-color: #f5f6fa;
+}
+.resume-cards{
+    margin: 80px 20px;
+     display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  position: relative;
+}
+.resume-card{
+     background:linear-gradient(145deg,#24002e,#3a0050) ;
+     border: 1px solid #5c0c65;
+     backdrop-filter: blur(8px);
+     animation: fadeInUp 0.8s ease forwards;
+     animation-delay: calc(0.1s * var(--i)); 
+     opacity: 0; /* شروع مخفی */
+     color: #fff0f5;
+     width: 250px;
+     height: 200px;
+     border-radius: 30px;
+     box-shadow: 0 4px 10px #a0a2b9;
+     padding: 16px;
+     margin-top: 15px;
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: space-between;
+}
+.resume-card.light{
+    background-color: #ffffff;
+}
+.resume-card:hover{
+    transform: translateY(-8px) scale(1.02);
+}
+.header-container {
+    display: flex;
+    align-items: center; 
+    margin-bottom: 16px; 
+}
+
+.header-container h1 {
+    font-size: 38px;
+    color: #ffdefb;
+    font-weight: 500;
+    margin-left: 10px; 
+}
+.header-container:hover svg{
+    transform: rotate(8deg) scale(1.2);
+}
+.header-container svg{
+    transition:transform 0.3 ease ;
+}
+.advanced{
+    background-color: #410449;
+    color: white;
+}
+.intermediate{
+    color: white;
+    background-color: #874aa0;
+}
+.learning{
+    background-color: #ffc0cb71;
+    
+    color: #ffc0cb;
+}
+button:hover{
+       transform: scale(1.1);
+    box-shadow: 
+        0 0 12px rgba(204, 41, 131, 0.13),
+        0 0 24px rgba(202, 17, 156, 0.308),
+        0 0 36px rgba(224, 56, 168, 0.226);
+}
+.language-container{
+    background:linear-gradient(145deg,#24002e,#3a0050) ;
+     border: 1px solid #5c0c65;
+     backdrop-filter: blur(8px);
+     animation: fadeInUp 0.8s ease forwards;
+     animation-delay: calc(0.1s * var(--i)); 
+     opacity: 0; /* شروع مخفی */
+     color: #fff0f5;
+     width: 225px;
+     height: 80px;
+     border-radius: 30px;
+     box-shadow: 0 4px 10px #a0a2b9;
+     padding: 18px;
+     padding-top:0 ;
+     margin-top: 15px;
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+     display:inline;
+    
+}
+
+.language-container h2{
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+}
+.language-container p{
+    margin: 0;
+    padding: 0;
+}
+.language-container h3{
+    text-align: center;
+    height: 35px;
+    margin: 10px;
+    display: inline-block;
+    width: 40px;
+    border-radius: 50%;
+    background-color: black;
+}
+/* .language-container:first-of-type{
+    top: 1000px;
+} */
